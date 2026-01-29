@@ -1,0 +1,68 @@
+/* General Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: white;
+}
+ 
+/* Header */
+header {
+    background-color: crimson;
+    text-align: center;
+    padding: 20px;
+}
+ 
+/* Navigation */
+nav {
+    background-color: darkgray;
+    text-align: center;
+    padding: 10px;
+}
+ 
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+ 
+nav a:hover {
+    color: crimson;
+}
+ 
+/* About Section */
+.about {
+    background-color: dimgray;
+    padding: 20px;
+    text-align: center;
+}
+ 
+/* Movies Section */
+.movies {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+ 
+.movie-card {
+    background-color: darkslategray;
+    padding: 15px;
+    width: 200px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 0 0 10px black;
+}
+ 
+.movie-card h3 {
+    color: crimson;
+}
+ 
+/* Footer */
+footer {
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+}
